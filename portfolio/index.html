@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Suresh Prashanth R, SDET Lead. Explore a Playwright release gate and the quality engineering behind it.">
+<title>Suresh Prashanth R | SDET Lead</title>
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell nav"><a class="brand" href="#main"><span class="monogram">SP</span> Suresh Prashanth R</a><nav aria-label="Main navigation"><a href="#demo">Demo</a><a href="#work">Work</a><a href="#contact">Contact</a></nav></header>
+<main id="main">
+<section class="shell hero">
+<div>
+<p class="eyebrow">Hi, I’m Suresh <span> / </span> SDET Lead</p>
+<h1>I help teams ship<br>with <em>confidence.</em></h1>
+<p class="lede">I like building tests the next engineer can pick up and understand. I lead UI and API automation, bring the checks that matter into CI, and coach QA engineers as they grow.</p>
+<p class="hero-stack">Playwright · TypeScript · Java · Selenium · REST Assured · GitHub Actions</p>
+<p class="availability"><span aria-hidden="true"></span>Open to Senior SDET, SDET Lead, and senior or lead Test Automation roles</p>
+<div class="actions"><a class="button primary" href="https://www.linkedin.com/in/suresh-prashanth-11a617168/">Contact me on LinkedIn</a><a class="button subtle" href="#demo">Try my release gate</a></div>
+</div>
+<figure class="hero-portrait">
+<div class="portrait-frame">
+<img src="suresh-portrait-840.webp" srcset="suresh-portrait-420.webp 420w, suresh-portrait-840.webp 840w" sizes="(max-width: 620px) 320px, 420px" width="840" height="1050" alt="Suresh Prashanth R smiling in a burgundy sweater" fetchpriority="high">
+</div>
+<figcaption>Suresh Prashanth R</figcaption>
+</figure>
+</section>
+<section class="metrics shell" aria-label="Engineering impact">
+<div><strong>13+</strong><span>repositories on a shared automation standard</span></div>
+<div><strong>35%</strong><span>fewer release defects reported after introducing CI/CD quality gates</span></div>
+<div><strong>5+</strong><span>junior QA engineers mentored</span></div>
+</section>
+<section id="demo" class="shell section">
+<header class="section-heading"><p class="eyebrow">Featured project</p><h2>Would you ship this checkout?</h2><p>I built this demo around a question I ask when writing a test: if this breaks, would I stop the release? Try both scenarios, then compare the simulation with the actual GitHub Actions runs.</p></header>
+<div class="lab">
+<div class="lab-controls">
+<h3>Choose a scenario</h3>
+<fieldset><legend class="sr-only">Release gate scenario</legend>
+<label><input type="radio" name="scenario" value="baseline" checked><span><strong>Passing baseline</strong><small>The checkout honors all three release rules.</small></span></label>
+<label><input type="radio" name="scenario" value="regression"><span><strong>Declined-payment regression</strong><small>A declined payment incorrectly creates an order.</small></span></label>
+</fieldset>
+<button class="button primary" id="run">Run the gate</button>
+</div>
+<div class="lab-output">
+<div class="terminal-title"><span class="terminal-icon" aria-hidden="true">›_</span> Checkout release gate <span id="status" role="status">Ready</span></div>
+<ul id="checks" aria-label="Release checks"><li><span>Checkout creates one order</span><b>Pending</b></li><li><span>Out of stock blocks a second order</span><b>Pending</b></li><li><span>Declined payment records no order</span><b>Pending</b></li></ul>
+<p id="result" aria-live="polite">Select a scenario and run the gate to see the release decision.</p>
+</div></div>
+<div class="evidence"><span>Verified GitHub Actions runs</span><a href="https://github.com/Sureshprashanth/test-automation-starter-kit-UI/actions/runs/47708793358">Passing baseline</a><a href="https://github.com/Sureshprashanth/test-automation-starter-kit-UI/actions/runs/47708820050">Regression caught</a></div>
+<details class="video"><summary>Watch the 60-second walkthrough</summary><video controls preload="none" src="walkthrough.mp4" aria-label="Captioned checkout release gate walkthrough"></video></details>
+</section>
+<section id="case-study" class="case"><div class="shell section case-grid">
+<header><p class="eyebrow">Leadership case study</p><h2>How I helped 13+ repositories work from one standard.</h2></header>
+<div class="case-steps">
+<details open><summary>Framework design</summary><p>I redesigned legacy suites around a modular hybrid Page Object Model so teams could reuse page interactions and maintain tests against a common structure.</p></details>
+<details><summary>Adoption and mentoring</summary><p>I used weekly code reviews to talk through what made a test easier to maintain. I also coached junior engineers as they began using the shared framework in their own repositories.</p></details>
+<details><summary>Release quality</summary><p>I introduced API-first checks and CI/CD quality gates to catch failures earlier. My reported outcome was a 35% reduction in release defects.</p></details>
+</div></div></section>
+<section id="work" class="shell section">
+<header class="section-heading"><p class="eyebrow">Selected work</p><h2>Explore the code.</h2></header>
+<div class="filters" role="group" aria-label="Filter projects">
+<button type="button" data-filter="all" aria-pressed="true">All projects</button><button type="button" data-filter="ui" aria-pressed="false">Browser testing</button><button type="button" data-filter="api" aria-pressed="false">API testing</button><button type="button" data-filter="framework" aria-pressed="false">Framework design</button>
+</div>
+<p id="project-count" class="sr-only" role="status">6 projects shown</p>
+<div class="projects">
+<article data-topics="ui framework"><p>Playwright · TypeScript · Cucumber</p><h3>Test Automation Starter Kit</h3><p>A modular Cucumber framework and a self-contained checkout release gate with passing and failing CI evidence.</p><a href="https://github.com/Sureshprashanth/test-automation-starter-kit-UI">View repository</a></article>
+<article data-topics="ui api"><p>Playwright · TypeScript</p><h3>Advanced Playwright Demos</h3><p>Focused examples of visual regression, network interception, custom fixtures, and combined UI and API tests.</p><a href="https://github.com/Sureshprashanth/advanced-playwright-demos-UI">View repository</a></article>
+<article data-topics="api"><p>Playwright · JavaScript · Allure</p><h3>Playwright API Automation</h3><p>REST request tests with reusable payload fixtures and Allure reporting.</p><a href="https://github.com/Sureshprashanth/playwrightAPIAutomation">View repository</a></article>
+<article data-topics="ui framework"><p>Playwright · JavaScript</p><h3>Playwright JavaScript UI</h3><p>Product and checkout tests organized with page objects, shared fixtures, and browser projects.</p><a href="https://github.com/Sureshprashanth/Playwright-JavaScript-UI">View repository</a></article>
+<article data-topics="api"><p>Java · REST Assured · JUnit</p><h3>REST Assured Java</h3><p>Gherkin API scenarios connected to Java assertions and executed through Maven.</p><a href="https://github.com/Sureshprashanth/RestAssuredJava">View repository</a></article>
+<article data-topics="ui framework"><p>Java · Selenium WebDriver</p><h3>Selenium Java</h3><p>Exercises that progress from browser basics to data-driven testing, Page Object Model, and Selenium Grid.</p><a href="https://github.com/Sureshprashanth/seleniumJava">View repository</a></article>
+</div></section>
+</main>
+<footer id="contact"><div class="shell footer-inner"><div><p class="eyebrow">Contact</p><h2>I’d like to hear what you’re building.</h2>If you’re hiring an experienced SDET or Test Automation Engineer, I’d be happy to talk about your team and where automation could help.</div><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/suresh-prashanth-11a617168/">LinkedIn</a><a class="button subtle" href="https://github.com/Sureshprashanth">GitHub</a></div></div></footer>
+</body></html>
